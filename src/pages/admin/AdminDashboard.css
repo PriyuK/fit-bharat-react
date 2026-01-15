@@ -1,0 +1,345 @@
+.admin-dashboard {
+    background-color: #0f172a;
+    min-height: 100vh;
+}
+
+.hover-light {
+    transition: all 0.2s ease;
+    text-decoration: none !important;
+    padding: 10px;
+    display: block;
+}
+
+.hover-light:hover {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Admin specific glass card override if needed */
+.admin-card {
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Bento Grid System */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+    height: auto;
+}
+
+@media (min-width: 1200px) {
+    .bento-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 1rem;
+        /* Calculate height: 100vh - Navbar(approx 70px) - Padding(approx 48px) - Title(approx 50px) */
+        height: calc(100vh - 180px);
+    }
+}
+
+.bento-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 1rem;
+    /* Tighter padding */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.bento-card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateY(-2px);
+}
+
+.span-col-2 {
+    grid-column: span 2;
+}
+
+.span-col-3 {
+    grid-column: span 3;
+}
+
+.span-col-4 {
+    grid-column: span 4;
+}
+
+.span-row-2 {
+    grid-row: span 2;
+}
+
+/* Hide scrollbar for internal lists */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Recent Signups List Styling */
+.signup-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.signup-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.2s ease;
+}
+
+.signup-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateX(4px);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Quick Action Buttons */
+.quick-action-btn {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.03);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.quick-action-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.quick-action-btn:active {
+    transform: translateY(-1px);
+}
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.75rem;
+    font-size: 1.25rem;
+    transition: transform 0.3s ease;
+}
+
+.quick-action-btn:hover .icon-box {
+    transform: scale(1.1);
+}
+
+/* Enhanced Table Styling */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    /* Hide scrollbar for cleaner UI as requested */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+}
+
+.table-responsive::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari/Opera */
+}
+
+/* Glass Table Styles */
+.glass-table thead th {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    /* Removed white-space: nowrap to allow wrapping and prevent horizontal scroll */
+    padding: 1rem;
+}
+
+.glass-table tbody td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+.glass-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.glass-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.glass-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Modal Glass Styling */
+.glass-modal .modal-content {
+    background: rgba(20, 25, 40, 0.95);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.glass-modal .modal-header,
+.glass-modal .modal-footer {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* Animation Utilities */
+.hover-transform:hover {
+    transform: translateY(-5px);
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+.transition-all {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Group Hover Utilities */
+.group-hover-visible {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.group-hover-action:hover .group-hover-visible {
+    opacity: 1;
+}
+
+/* Typography */
+.letter-spacing-1 {
+    letter-spacing: 1px;
+}
+
+.letter-spacing-2 {
+    letter-spacing: 2px;
+}
+
+.x-small {
+    font-size: 0.75rem;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Shadow Glows */
+.shadow-glow-light {
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.shadow-glow-danger {
+    box-shadow: 0 0 15px rgba(220, 53, 69, 0.4);
+}
+
+.shadow-glow-warning {
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.4);
+}
+
+/* Task Wall Specific */
+.break-inside-avoid {
+    break-inside: avoid;
+}
+
+/* Button Customizations */
+.btn-primary-custom {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    border: none;
+}
+
+.btn-danger-custom {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    border: none;
+    color: #a61e4d;
+}
+
+.btn-warning-custom {
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    border: none;
+}
+
+.btn-glow:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Dropdown Customization */
+.no-caret::after {
+    display: none !important;
+}
+
+.dropdown-toggle .bi-chevron-up {
+    transition: transform 0.3s ease;
+}
+
+.dropdown-toggle[aria-expanded="true"] .bi-chevron-up {
+    transform: rotate(180deg);
+}
+
+/* Animations */
+.fade-in-up {
+    animation: fadeInUp 0.4s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom Switch Toggle */
+.custom-switch .form-check-input:checked {
+    background-color: var(--bs-success);
+    border-color: var(--bs-success);
+}

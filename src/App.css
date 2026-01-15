@@ -1,0 +1,17 @@
+/* App specific styles if needed */
+
+/* Fix Accordion Visibility in Dark Mode */
+.accordion-button {
+    background-color: transparent !important;
+    color: white !important;
+    box-shadow: none !important;
+}
+
+.accordion-button::after {
+    filter: invert(1);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    color: white !important;
+}

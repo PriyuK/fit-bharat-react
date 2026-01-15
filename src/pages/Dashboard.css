@@ -1,0 +1,19 @@
+.user-dashboard {
+    padding-top: 100px;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.dashboard-stat-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.progress-bar-custom {
+    height: 8px;
+    border-radius: 4px;
+}
